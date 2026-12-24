@@ -57,9 +57,6 @@ It does not guarantee betting profits.
 - Streamlit
 - pytest
 
-## Current Progress
-
-Day 1: Project setup and initial dataset inspection.
 
 ## Disclaimer
 
